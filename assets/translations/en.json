@@ -1,0 +1,46 @@
+{
+  "hello": "Hey, {name}",
+  "home": "Home",
+  "settings": "Settings",
+  "logout": "Logout",
+  "change_lang": "Change Language",
+  "english": "English",
+  "arabic": "Arabic",
+
+  "categories": {
+    "cleanser": "Cleanser",
+    "moisturizer": "Moisturizer",
+    "serum": "Serum",
+    "protect": "Protect"
+  },
+
+  "products": {
+    "foam_cleanser": "Foam Cleanser",
+    "gel_cleanser": "Gel Cleanser",
+    "cream_cleansers": "Cream Cleansers",
+    "aloe_moisturizer": "Aloe Moisturizer",
+    "cream_moisturizer": "Cream Moisturizer",
+    "vitamin_c_serum": "Vitamin C Serum",
+    "hyaluronic_serum": "Hyaluronic Serum",
+    "sunscreen": "Sunscreen"
+  },
+  
+  "cart": "Cart",
+  "favorites": "Favorites",
+  
+  
+  "profile": "profile",
+  "account": "account",
+  "your_profile": "your Profile",
+  "change_password": "change Password",
+  "orders": "orders",
+  "my_orders": "My Orders",
+  "track_orders": "track Orders",
+  "confirm_logout": "confirm Logout",
+  "logout_message": "are you sure you want to log out?",
+  "cancel": "cancel"
+
+
+  
+
+}

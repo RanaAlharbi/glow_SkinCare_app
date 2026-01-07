@@ -1,0 +1,39 @@
+{
+  "hello": "مرحباً، {name}",
+  "home": "الرئيسية",
+  "settings": "الإعدادات",
+  "logout": "تسجيل الخروج",
+  "change_lang": "تغيير اللغة",
+  "english": "English",
+  "arabic": "العربية",
+
+  "categories": {
+    "cleanser": "منظف",
+    "moisturizer": "مرطب",
+    "serum": "سيروم",
+    "protect": "حماية"
+  },
+
+  "products": {
+    "foam_cleanser": "منظف رغوي",
+    "gel_cleanser": "منظف جل",
+    "cream_cleansers": "كريم منظف",
+    "aloe_moisturizer": "مرطب الوفيرا",
+    "cream_moisturizer": "كريم مرطب",
+    "vitamin_c_serum": "سيروم فيتامين سي",
+    "hyaluronic_serum": "سيروم الهيالورونيك",
+    "sunscreen": "واقي الشمس"
+  },
+  "cart": "السلة",
+  "favorites": "المفضلة",
+  "profile": "الملف الشخصي",
+  "account": "الحساب",
+  "your_profile": "ملفك الشخصي",
+  "change_password": "تغيير كلمة المرور",
+  "orders": "الطلبات",
+  "my_orders": "طلباتي",
+  "track_orders": "تتبع الطلبات",
+  "confirm_logout": "تأكيد تسجيل الخروج",
+  "logout_message": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+  "cancel": "إلغاء"
+}
